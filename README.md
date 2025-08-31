@@ -7,6 +7,84 @@ Doxing By KetoprakBom911
 Team: HACKTIVIST INDONESIA
 ______________________________________________________________________________________
 ______________________________________________________________________________________
+🚗 INFORMASI KENDARAAN 🚗
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚙 DATA KENDARAAN
+🔢 Plat Nomor: B-1-DPR
+🏭 Merk: JEEP
+🚘 Type: WRANGLER 3.6 AT
+📋 Model: JEEP
+📅 Tahun Pembuatan: 2013
+⚙️ Isi Cylinder: 3504 cc
+⛽ Bahan Bakar: BENSIN
+🎨 Warna Kendaraan: HITAM
+🏷️ Warna TNKB: HITAM
+🛞 Jumlah Roda: 4
+🔧 Jumlah Sumbu: 2
+🚗 Jenis Kendaraan: MB. PENUMPANG
+
+👤 DATA PEMILIK
+👨‍💼 Nama Pemilik: BAMBANG SOESATYO SE,MBA
+🆔 NIK: 3175071009620010
+💼 Pekerjaan: ANGGOTA DPR RI
+🏠 Alamat: JL. BALADEWA B.11 RT. 014 RW. 006 KEL. DUREN SAWIT KEC. DUREN SAWIT JAKARTA TIMUR
+
+🔧 DATA TEKNIS
+🔗 No. Rangka: 1C4HJWLG8DL597575
+⚙️ No. Mesin: DL597575
+
+📄 DOKUMEN KENDARAAN
+📘 No. BPKB: K06182001
+🧾 No. Faktur: 0192/GA-J.WRANGLER 3.6 A/T/JKT/IX/2013
+📅 Tanggal Faktur: 2013-09-10
+📝 Tanggal Daftar: 2024-04-04 06:34:08.000000
+📅 Tanggal Daftar Pertama: 2013-09-21
+
+📊 INFORMASI TAMBAHAN
+📝 No. Form ABC: FA-099120/KPU.01/BD.02/M/2013
+🏛️ Kantor Bea Cukai: TANJUNG PRIOK
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ Data berhasil ditemukan
+🕐 Waktu: 1/9/2025, 04.06.06
+
+👤 Nama Pemilik       : BAMBANG SOESATYO SE,MBA
+🚙 Nomor Polisi       : B-1-DPR
+🏭 Merk/Tipe          : JEEP WRANGLER 3.6 AT
+🎨 Warna Kendaraan    : HITAM
+📅 Tahun Pembuatan    : 2013
+🚗 Jenis Kendaraan    : MB. PENUMPANG
+🏠 Alamat Pemilik     : JL. BALADEWA B.11 RT. 014 RW. 006 KEL. DUREN SAWIT KEC. DUREN SAWIT JAKARTA TIMUR
+💼 Pekerjaan Pemilik  : ANGGOTA DPR RI
+🆔 No. KTP            : 3175071009620010
+👨‍👩‍👧‍👦 No. KK             : N/A
+📞 No. HP             : N/A
+📧 Email              : N/A
+📄 Tanggal STNK       : N/A
+
+
+🆔 No. Kartu BPJS     : 0000198848665
+👤 Nama Peserta       : BAMBANG SOESATYO.SE.MBA
+⚧️ Jenis Kelamin      : Laki-laki
+🎂 Tanggal Lahir      : 1962-09-10
+📊 Umur               : 62 tahun, 11 bulan, 22 hari
+📊 Status Peserta     : AKTIF
+👥 Jenis Peserta      : PEJABAT NEGARA
+🏥 Hak Kelas          : KELAS I
+🏢 Provider Fasilitas : Puskesmas Senen
+📅 TMT (Terhitung)    : 2020-08-11
+📅 TAT (Berakhir)     : 2050-12-31
+📞 No. Telepon MR     : N/A
+🆔 No. Medical Record : N/A
+
+🏘️ Kelurahan/Desa     : Duren Sawit
+🏙️ Kecamatan          : Duren Sawit
+🏛️ Kabupaten/Kota     : Administrasi Jakarta Timur
+🗺️ Provinsi           : DKI Jakarta
+📮 Kode Pos           : N/A
+📡 Koordinat GPS      : -6.2333329, 106.9158713
+
 Note:
 Beliau tidak memiliki akun wa, nomor tersebut hanya bisa melalui telpon biasa dan atau email dll
 
